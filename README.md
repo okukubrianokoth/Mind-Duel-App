@@ -85,10 +85,10 @@ Please make sure to:
 
 ## Team Credits
 This project was developed collaboratively by the following contributors:
-1. Wambui Kibathi – Team Lead, Frontend Development, App Structure, Timer, Quiz card, Difficulty selector, Topics card.
-2. Afya Mosingi – Nav Bar, Error Boundary logic, LightDarkToggle feature.
-3. Aaaqil West – Authentication Logic, Register/Login Form, About Page.
-4. Samuel Baraka – Profile Page, Result Handling
+1. Okuku Brian – Team Lead, Frontend Development, App Structure, Timer, Quiz card, Difficulty selector, Topics card.
+2. Samuel Soita – Nav Bar, Error Boundary logic, LightDarkToggle feature.
+3. Hafifa Hussein – Authentication Logic, Register/Login Form, About Page.
+4. Elvis Chumo – Profile Page, Result Handling
 Special thanks to everyone who contributed their time and effort to make MindDuel possible!
 
 ## Live Site
@@ -100,7 +100,7 @@ API errors? Ensure your frontend is using the correct endpoint (deployed by defa
 
 ## ©️ Copyright
 
-© 2025 Wambui Kibathi. All rights reserved.
+© 2025 Okuku Brian. All rights reserved.
 
 ---
 
